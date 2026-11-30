@@ -1,0 +1,29 @@
+{
+  "_help": "Each rule is checked after the daily run. When a rule is met you get a Windows notification, at most once a day per rule. Sources: tavex, internetowykantor, revolut, mastercard, ecb, nbp. Fields: buy (they buy your euros), sell (they sell euros), mid. Higher buy = more złoty for your euros.",
+  "rules": [
+    {
+      "id": "tavex-buy",
+      "label": "Tavex buys euros at 4.45 PLN or more",
+      "source": "tavex",
+      "field": "buy",
+      "op": ">=",
+      "value": 4.45
+    },
+    {
+      "id": "revolut-rate",
+      "label": "Revolut gives 4.50 PLN per euro or more",
+      "source": "revolut",
+      "field": "mid",
+      "op": ">=",
+      "value": 4.5
+    },
+    {
+      "id": "ecb-drop",
+      "label": "ECB rate falls to 4.40 PLN or lower",
+      "source": "ecb",
+      "field": "mid",
+      "op": "<=",
+      "value": 4.4
+    }
+  ]
+}

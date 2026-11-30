@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="ISO-8859-2"?>
+<!-- Test fixture: same layout as static.nbp.pl; EUR value as checked on nbp.pl, other currencies cut -->
+<tabela_kursow typ="A" uid="26a231">
+<numer_tabeli>231/A/NBP/2026</numer_tabeli>
+<data_publikacji>2026-11-27</data_publikacji>
+<pozycja><nazwa_waluty>dolar amerykański</nazwa_waluty><przelicznik>1</przelicznik><kod_waluty>USD</kod_waluty><kurs_sredni>3,8000</kurs_sredni></pozycja>
+<pozycja><nazwa_waluty>euro</nazwa_waluty><przelicznik>1</przelicznik><kod_waluty>EUR</kod_waluty><kurs_sredni>4,4673</kurs_sredni></pozycja>
+</tabela_kursow>

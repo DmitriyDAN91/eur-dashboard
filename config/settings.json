@@ -1,0 +1,13 @@
+{
+  "_help": "Settings for the daily run. Edit and save; the next run uses them.",
+  "tavex": {
+    "office_id": "30",
+    "office_name": "Warszawa, Świętokrzyska",
+    "page": "https://tavex.pl/kantor-warszawa-centrum/?officeId=30"
+  },
+  "revolut": {
+    "country": "LT",
+    "plan_id": "STANDARD_LT"
+  },
+  "schedule_time": "17:30"
+}

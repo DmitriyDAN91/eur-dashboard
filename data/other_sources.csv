@@ -1,0 +1,3 @@
+name,kind,date,time,buy,sell,source
+internetowykantor.pl,"Online exchange, transfer only",2026-11-29,13:20,4.4519,4.4819,https://internetowykantor.pl/kursy-walut/
+Erste Bank Polska,"Bank, cash rates",2026-11-27,table 231d/26,4.3008,4.6360,"https://www.erste.pl/przydatne-informacje/kursy-walut (table 231d/26 of 27-11-2026, ""Kursy kupna/sprzedaży pieniędzy"")"

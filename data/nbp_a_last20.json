@@ -1,0 +1,107 @@
+{
+ "table": "A",
+ "currency": "euro",
+ "code": "EUR",
+ "rates": [
+  {
+   "no": "212/A/NBP/2026",
+   "effectiveDate": "2026-10-30",
+   "mid": 4.3955
+  },
+  {
+   "no": "213/A/NBP/2026",
+   "effectiveDate": "2026-11-02",
+   "mid": 4.4185
+  },
+  {
+   "no": "214/A/NBP/2026",
+   "effectiveDate": "2026-11-03",
+   "mid": 4.4233
+  },
+  {
+   "no": "215/A/NBP/2026",
+   "effectiveDate": "2026-11-04",
+   "mid": 4.4014
+  },
+  {
+   "no": "216/A/NBP/2026",
+   "effectiveDate": "2026-11-05",
+   "mid": 4.3916
+  },
+  {
+   "no": "217/A/NBP/2026",
+   "effectiveDate": "2026-11-06",
+   "mid": 4.3925
+  },
+  {
+   "no": "218/A/NBP/2026",
+   "effectiveDate": "2026-11-09",
+   "mid": 4.3873
+  },
+  {
+   "no": "219/A/NBP/2026",
+   "effectiveDate": "2026-11-10",
+   "mid": 4.3895
+  },
+  {
+   "no": "220/A/NBP/2026",
+   "effectiveDate": "2026-11-12",
+   "mid": 4.4018
+  },
+  {
+   "no": "221/A/NBP/2026",
+   "effectiveDate": "2026-11-13",
+   "mid": 4.407
+  },
+  {
+   "no": "222/A/NBP/2026",
+   "effectiveDate": "2026-11-16",
+   "mid": 4.4048
+  },
+  {
+   "no": "223/A/NBP/2026",
+   "effectiveDate": "2026-11-17",
+   "mid": 4.4032
+  },
+  {
+   "no": "224/A/NBP/2026",
+   "effectiveDate": "2026-11-18",
+   "mid": 4.4089
+  },
+  {
+   "no": "225/A/NBP/2026",
+   "effectiveDate": "2026-11-19",
+   "mid": 4.4165
+  },
+  {
+   "no": "226/A/NBP/2026",
+   "effectiveDate": "2026-11-20",
+   "mid": 4.4559
+  },
+  {
+   "no": "227/A/NBP/2026",
+   "effectiveDate": "2026-11-23",
+   "mid": 4.4556
+  },
+  {
+   "no": "228/A/NBP/2026",
+   "effectiveDate": "2026-11-24",
+   "mid": 4.4633
+  },
+  {
+   "no": "229/A/NBP/2026",
+   "effectiveDate": "2026-11-25",
+   "mid": 4.4809
+  },
+  {
+   "no": "230/A/NBP/2026",
+   "effectiveDate": "2026-11-26",
+   "mid": 4.4802
+  },
+  {
+   "no": "231/A/NBP/2026",
+   "effectiveDate": "2026-11-27",
+   "mid": 4.4673
+  }
+ ]
+}

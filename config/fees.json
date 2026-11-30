@@ -1,0 +1,30 @@
+{
+  "_help": "Fees used by the 'Need złoty?' calculator. Check them when your bank changes its price list; you can also change them on the page.",
+  "checked": "2026-11-29",
+  "swedbank": {
+    "card_network": "Mastercard",
+    "fx_fee_pct": 2.45,
+    "atm_pct": 2.0,
+    "atm_min_eur": 3.0,
+    "source": "Swedbank LT price list, debit cards (valid from 2026-01-01): currency exchange fee for non-euro operations 2.45% on top of the Mastercard rate; cash at ATMs outside Swedbank and BANKOMATAS.LT networks 2%, min 3 EUR; the ATM owner may add its own fee.",
+    "url": "https://www.swedbank.lt/private/home/more/pricesrates/allFunds/static/pdf/cookies_policy_lt.pdf"
+  },
+  "revolut": {
+    "plan": "Standard",
+    "exchange_limit_eur": 1000,
+    "fair_usage_pct": 1.0,
+    "weekend_pct": 1.0,
+    "atm_free_count": 5,
+    "atm_free_eur": 200,
+    "atm_fee_pct": 2.0,
+    "atm_min_eur": 1.0,
+    "source": "Revolut LT, Standard plan: exchange limit 1,000 EUR a month, then 1% fair usage fee; weekend exchange fee 1% (Fri 17:00 – Sun 18:00 New York time); free ATM withdrawals up to 5 or 200 EUR per rolling month, then 2%, min 1 EUR.",
+    "url": "https://www.revolut.com/en-LT/legal/standard-fees/"
+  },
+  "eur_cash_at_home": {
+    "pct": 0.5,
+    "min_eur": 0.5,
+    "source": "Getting euro cash to take to Tavex: Swedbank LT, cash at Swedbank and BANKOMATAS.LT ATMs 0.5%, min 0.5 EUR. Set to 0 if you already have cash."
+  },
+  "atm_operator_fee_pln": 0
+}

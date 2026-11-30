@@ -1,0 +1,8 @@
+# Only on the computer, not on GitHub
+docs/
+archive/
+config/python_path.txt
+data/run_log.txt
+__pycache__/
+*.pyc
+project.zip
