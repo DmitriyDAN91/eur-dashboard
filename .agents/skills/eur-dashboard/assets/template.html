@@ -573,6 +573,7 @@ const FEES = __FEES__;            // config/fees.json
 const ALERTS = __ALERTS__;        // alert rules with current values (check_alerts.py)
 const ECB = __ECB__;              // ECB EUR/PLN [date, rate], last 30 publications
 const META = __META__;            // schedule time, Tavex branch
+const ON_WEB = location.protocol==='http:'||location.protocol==='https:';  // opened from the website
 const LS_KEY = 'eur_dashboard_tavex_added_v1';
 
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
@@ -895,7 +896,7 @@ function renderDataDate(){
   let st='';
   if(LIVE_ST.state==='loading')st='Checking for newer rates…';
   else if(LIVE_ST.state==='done'){const fromRun=['Tavex','Revolut','Mastercard'];
-    st=LIVE_ST.ok.length?`Fresh just now: ${LIVE_ST.ok.join(', ')}. ${fromRun.join(', ')} come from the last update${run?` (${dd(run.slice(0,10))} ${run.slice(11,16)})`:''}; open the page with open_dashboard.bat to refresh them too.`
+    st=LIVE_ST.ok.length?`Fresh just now: ${LIVE_ST.ok.join(', ')}. ${fromRun.join(', ')} come from the last update${run?` (${dd(run.slice(0,10))} ${run.slice(11,16)})`:''}${ON_WEB?'; they update once a day':'; open the page with open_dashboard.bat to refresh them too'}.`
       :`Could not load fresh rates here, so the page shows the rates saved${run?` on ${dd(run.slice(0,10))} at ${run.slice(11,16)}`:''}.`;}
   el.innerHTML=`<span class="d">Rates as of ${dd(head.slice(0,10))} ${head.slice(0,4)}, ${head.slice(11,16)}</span><span class="s">${esc(parts.join(', '))}</span>`
     +`<button type="button" class="btn small" id="live-refresh"${LIVE_ST.state==='loading'?' disabled':''}>Refresh</button>`+(st?`<span class="live-st" role="status">${esc(st)}</span>`:'');
@@ -909,7 +910,7 @@ function renderLive(){
   let col=bad.length||age>36||LIVE.seed?'var(--amber)':'var(--good)';
   let txt=META.schedule_time?`The rates update every day at ${esc(META.schedule_time)}.`:`Rates collected ${dd(at.slice(0,10))} at ${at.slice(11,16)}.`;
   if(LIVE.seed)txt+=` The saved rates are from ${dd(at.slice(0,10))}; the next update replaces them.`;
-  else if(age>36)txt+=` The last update was ${Math.round(age/24)} day${Math.round(age/24)>1?'s':''} ago, so the automatic update may not be running. Open the page with open_dashboard.bat to update now.`;
+  else if(age>36)txt+=` The last update was ${Math.round(age/24)} day${Math.round(age/24)>1?'s':''} ago, so the automatic update may not be running.${ON_WEB?'':' Open the page with open_dashboard.bat to update now.'}`;
   if(bad.length)txt+=` Not updated on the last run: ${bad.map(([k,s])=>`${SRC_NAME[k]||k} (${esc(s.error||'no data')})`).join('; ')}. Older values are used where they exist.`;
   n.innerHTML=`<span class="dotc" style="background:${col}" aria-hidden="true"></span><span>${txt}</span>`;
 }
