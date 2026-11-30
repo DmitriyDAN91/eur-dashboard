@@ -46,6 +46,10 @@ jobs:
             git rm -q project.zip
           fi
 
+      # Files listed in .gitignore live only on the computer (Windows launchers, course files).
+      - name: Remove computer-only files from the repository
+        run: git ls-files -ci --exclude-standard -z | xargs -0 -r git rm -q --cached
+
       - name: Tests
         run: python3 -m unittest discover -s tests
 
@@ -66,7 +70,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "Nothing new to save"
           else
-            git commit -q -m "Rates $(date '+%Y-%m-%d %H:%M')"
+            git commit -q -m "Daily update $(date '+%Y-%m-%d %H:%M')"
             git pull -q --rebase && git push -q
           fi
 
