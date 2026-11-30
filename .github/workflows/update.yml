@@ -30,25 +30,30 @@ jobs:
       PYTHONIOENCODING: utf-8
       S: .agents/skills/eur-dashboard/scripts
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v6
 
       # To update the whole project from your computer, upload a project.zip
       # of the project folder on GitHub; this step unpacks it and removes the zip.
+      # Rates already collected here (data/) are kept, not replaced by the computer's copy.
       - name: Unpack project.zip if one was uploaded
         run: |
           if [ -f project.zip ]; then
-            unzip -o -q project.zip -x '.github/*'
+            if [ -d data ]; then
+              unzip -o -q project.zip -x '.github/*' 'data/*'
+            else
+              unzip -o -q project.zip -x '.github/*'
+            fi
             git rm -q project.zip
           fi
+
+      - name: Tests
+        run: python3 -m unittest discover -s tests
 
       - name: NBP rates
         run: python3 "$S/fetch_nbp.py" || echo "::warning::NBP did not answer; the saved rates stay"
 
       - name: Today's rates from all sources
         run: python3 "$S/collect_rates.py" || echo "::warning::Some sources did not answer; their saved rates stay"
-
-      - name: Tests
-        run: python3 -m unittest discover -s tests
 
       - name: Build the page
         run: python3 "$S/build_dashboard.py"
@@ -71,7 +76,7 @@ jobs:
           cp eur_dashboard.html "$RUNNER_TEMP/site/index.html"
           touch "$RUNNER_TEMP/site/.nojekyll"
 
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
           path: ${{ runner.temp }}/site
