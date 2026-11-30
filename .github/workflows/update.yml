@@ -1,0 +1,79 @@
+# Collects today's rates, rebuilds the page and publishes it on GitHub Pages.
+# Runs every day by itself; to run it now: Actions tab -> "Update rates and website" -> Run workflow.
+name: Update rates and website
+
+on:
+  schedule:
+    - cron: '17 15 * * *'   # every day around 17:17 Vilnius time in winter, 18:17 in summer
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ['data/**']
+
+permissions:
+  contents: write   # save new rates to the repository
+  pages: write      # publish the website
+  id-token: write
+
+concurrency:
+  group: update-and-pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      TZ: Europe/Vilnius
+      PYTHONIOENCODING: utf-8
+      S: .agents/skills/eur-dashboard/scripts
+    steps:
+      - uses: actions/checkout@v5
+
+      # To update the whole project from your computer, upload a project.zip
+      # of the project folder on GitHub; this step unpacks it and removes the zip.
+      - name: Unpack project.zip if one was uploaded
+        run: |
+          if [ -f project.zip ]; then
+            unzip -o -q project.zip -x '.github/*'
+            git rm -q project.zip
+          fi
+
+      - name: NBP rates
+        run: python3 "$S/fetch_nbp.py" || echo "::warning::NBP did not answer; the saved rates stay"
+
+      - name: Today's rates from all sources
+        run: python3 "$S/collect_rates.py" || echo "::warning::Some sources did not answer; their saved rates stay"
+
+      - name: Tests
+        run: python3 -m unittest discover -s tests
+
+      - name: Build the page
+        run: python3 "$S/build_dashboard.py"
+
+      - name: Save new rates to the repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing new to save"
+          else
+            git commit -q -m "Rates $(date '+%Y-%m-%d %H:%M')"
+            git pull -q --rebase && git push -q
+          fi
+
+      - name: Prepare the website
+        run: |
+          mkdir -p "$RUNNER_TEMP/site"
+          cp eur_dashboard.html "$RUNNER_TEMP/site/index.html"
+          touch "$RUNNER_TEMP/site/.nojekyll"
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ runner.temp }}/site
+      - id: deploy
+        uses: actions/deploy-pages@v5
