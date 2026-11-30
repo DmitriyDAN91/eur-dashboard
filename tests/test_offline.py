@@ -20,6 +20,10 @@ from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 FIX = Path(__file__).resolve().parent / "fixtures"
+SCRIPTS = ROOT / ".agents/skills/eur-dashboard/scripts"
+# Some tools live only on the computer, not in the GitHub copy: their tests are skipped there.
+def on_computer(path):
+    return unittest.skipUnless(path.exists(), f"{path.name} is only in the project folder on the computer")
 
 
 def fake_urlopen(routes):
@@ -97,6 +101,7 @@ class EurDashboardTests(ProjectCopy):
         self.assertIn("--from-cache", str(e.exception.code))
         self.assertEqual((self.proj / "data/nbp_a_last20.json").read_bytes(), before)
 
+    @on_computer(SCRIPTS / "add_tavex.py")
     def test_add_tavex_checks(self):
         args = ["--date", "2026-11-30", "--time", "10:05", "--branch", "Warszawa Centrum", "--tier", "retail"]
         self.assertNotEqual(self.run_main("add_tavex", *args, "--skup", "4.56", "--sprzedaz", "4.37")[0], 0)  # swapped
@@ -108,6 +113,7 @@ class EurDashboardTests(ProjectCopy):
         self.assertEqual(len(rows), 3)
         self.assertTrue(rows[-1].startswith("2026-11-30,10:05,Warszawa Centrum,retail,4.3700,4.5600"))
 
+    @on_computer(SCRIPTS / "add_tavex.py")
     def test_add_tavex_import_from_page(self):
         page_csv = self.tmp / "tavex_log_download.csv"
         page_csv.write_text(  # same columns as the page's "Download notes (CSV)"
@@ -137,6 +143,7 @@ class EurDashboardTests(ProjectCopy):
         self.assertEqual(h["2026-11-11"], "Independence Day")
         self.assertIn("2026-12-24", h)
 
+    @on_computer(SCRIPTS / "verify_nbp_site.py")
     def test_verify_nbp_site_ok(self):
         code, out = self.run_main("verify_nbp_site", routes=self.xml_routes())
         self.assertEqual(code, 0, out)
@@ -144,6 +151,7 @@ class EurDashboardTests(ProjectCopy):
         self.assertTrue(res["all_ok"])
         self.assertEqual([r["date"] for r in res["results"]], ["2026-11-27", "2026-11-20"])
 
+    @on_computer(SCRIPTS / "verify_nbp_site.py")
     def test_verify_nbp_site_mismatch(self):
         routes = self.xml_routes()
         key = "https://static.nbp.pl/dane/kursy/xml/c231z261127.xml"
@@ -286,6 +294,7 @@ class DailyRunTests(ProjectCopy):
         self.assertIn("tavex.pl website, collected automatically", html)
 
 
+@on_computer(ROOT / ".agents/skills/nbp-rate")
 class NbpRateTests(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())

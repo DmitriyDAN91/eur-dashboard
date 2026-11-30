@@ -1,8 +1,17 @@
-# Only on the computer, not on GitHub
+# Only on the computer, not on GitHub. The website workflow removes these from the repository.
 docs/
 archive/
-config/python_path.txt
-data/run_log.txt
+*.bat
+/AGENTS.md
+.agents/roles/
+.agents/skills/nbp-rate/
+.agents/skills/eur-dashboard/scripts/windows/
+.agents/skills/eur-dashboard/scripts/add_tavex.py
+.agents/skills/eur-dashboard/scripts/verify_nbp_site.py
+/data/nbp_site_check.json
+/data/run_log.txt
+/config/python_path.txt
+/eur_dashboard.html
 __pycache__/
 *.pyc
 project.zip

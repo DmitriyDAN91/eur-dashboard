@@ -6,7 +6,7 @@
 
 Страница открывается по ссылке с любого устройства: **https://dmitriydan91.github.io/eur-dashboard/**
 
-- Код и данные лежат в публичном репозитории https://github.com/DmitriyDAN91/eur-dashboard (папок `docs/` и `archive/` там нет).
+- Код и данные лежат в публичном репозитории https://github.com/DmitriyDAN91/eur-dashboard Там только то, что нужно сайту. Файлы для Windows (`*.bat`), навык `nbp-rate`, роль проверяющего, `AGENTS.md`, `docs/` и `archive/` есть только на компьютере: их список — в `.gitignore`, задание на GitHub само убирает их из репозитория. Тесты этих файлов на GitHub пропускаются.
 - Каждый день около 17:17 по Вильнюсу (летом 18:17) GitHub сам собирает курсы, проверяет тесты, пересобирает страницу и публикует её. Компьютер для этого не нужен. Файл задания — `.github/workflows/update.yml`.
 - Обновить сейчас: на GitHub вкладка **Actions** → **Update rates and website** → **Run workflow**.
 - При открытии сайт, как и файл, сам подтягивает свежие курсы NBP, ECB и internetowykantor.pl.
@@ -75,16 +75,16 @@
 ```
 eur-dashboard-project/
 ├── eur_dashboard.html          страница (собирается скриптом)
-├── open_dashboard.bat          обновить все курсы и открыть страницу
+├── open_dashboard.bat          обновить все курсы и открыть страницу (только на компьютере)
 ├── update_dashboard.bat        обновить сейчас
 ├── setup_daily_run.bat         включить ежедневный запуск
 ├── remove_daily_run.bat        выключить
 ├── config/                     настройки, комиссии, оповещения
 ├── data/                       курсы, история, журнал
 ├── .github/workflows/update.yml   ежедневное обновление сайта на GitHub
-├── .agents/roles/page-reviewer.md   роль проверяющего страницы, для любого агента (урок 4)
+├── .agents/roles/page-reviewer.md   роль проверяющего страницы, для любого агента (урок 4, только на компьютере)
 ├── .agents/skills/
-│   ├── nbp-rate/               курс NBP на дату и пересчёт CSV (урок 3, N1–N4, 3.10)
+│   ├── nbp-rate/               курс NBP на дату и пересчёт CSV (урок 3, N1–N4, 3.10; только на компьютере)
 │   └── eur-dashboard/          этот дашборд
 │       ├── SKILL.md
 │       ├── scripts/            fetch_nbp, collect_rates, check_alerts, build_dashboard, ways,

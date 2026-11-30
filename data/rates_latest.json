@@ -1,9 +1,9 @@
 {
- "collected_at": "2026-11-30T10:20+02:00",
+ "collected_at": "2026-11-30T10:21+02:00",
  "sources": {
   "tavex": {
    "ok": true,
-   "at": "2026-11-30T10:20+02:00",
+   "at": "2026-11-30T10:21+02:00",
    "buy": 4.418,
    "sell": 4.499,
    "mid": null,
@@ -45,31 +45,31 @@
   },
   "internetowykantor": {
    "ok": true,
-   "at": "2026-11-30T10:20+02:00",
-   "buy": 4.4481,
-   "sell": 4.4781,
-   "mid": 4.4631,
-   "rate_date": "2026-11-30T08:20:51.099Z",
+   "at": "2026-11-30T10:21+02:00",
+   "buy": 4.4485,
+   "sell": 4.4785,
+   "mid": 4.4635,
+   "rate_date": "2026-11-30T08:21:41.103Z",
    "details": {
     "note": "online exchange, transfers only"
    }
   },
   "revolut": {
    "ok": true,
-   "at": "2026-11-30T10:20+02:00",
+   "at": "2026-11-30T10:21+02:00",
    "buy": null,
    "sell": null,
-   "mid": 4.443163656788713,
-   "rate_date": "2026-11-30T08:20+00:00",
+   "mid": 4.443522026211653,
+   "rate_date": "2026-11-30T08:21+00:00",
    "details": {
     "plan": "STANDARD_LT",
     "weekend_fee_pct_now": 0.0,
-    "rate_time_utc": "2026-11-30T08:20+00:00"
+    "rate_time_utc": "2026-11-30T08:21+00:00"
    }
   },
   "mastercard": {
    "ok": true,
-   "at": "2026-11-30T10:20+02:00",
+   "at": "2026-11-30T10:21+02:00",
    "buy": null,
    "sell": null,
    "mid": 4.463299,
@@ -80,7 +80,7 @@
   },
   "ecb": {
    "ok": true,
-   "at": "2026-11-30T10:20+02:00",
+   "at": "2026-11-30T10:21+02:00",
    "buy": null,
    "sell": null,
    "mid": 4.4678,
