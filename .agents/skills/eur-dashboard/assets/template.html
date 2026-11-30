@@ -908,7 +908,7 @@ function renderLive(){
   const at=LIVE.collected_at, age=(Date.now()-Date.parse(at))/36e5;
   const bad=Object.entries(LIVE.sources).filter(([k,s])=>!s.ok);
   let col=bad.length||age>36||LIVE.seed?'var(--amber)':'var(--good)';
-  let txt=META.schedule_time?`The rates update every day at ${esc(META.schedule_time)}.`:`Rates collected ${dd(at.slice(0,10))} at ${at.slice(11,16)}.`;
+  let txt=META.schedule_time?(ON_WEB?`The rates update once a day, around ${esc(META.schedule_time)}.`:`The rates update every day at ${esc(META.schedule_time)}.`):`Rates collected ${dd(at.slice(0,10))} at ${at.slice(11,16)}.`;
   if(LIVE.seed)txt+=` The saved rates are from ${dd(at.slice(0,10))}; the next update replaces them.`;
   else if(age>36)txt+=` The last update was ${Math.round(age/24)} day${Math.round(age/24)>1?'s':''} ago, so the automatic update may not be running.${ON_WEB?'':' Open the page with open_dashboard.bat to update now.'}`;
   if(bad.length)txt+=` Not updated on the last run: ${bad.map(([k,s])=>`${SRC_NAME[k]||k} (${esc(s.error||'no data')})`).join('; ')}. Older values are used where they exist.`;
@@ -1066,7 +1066,7 @@ function renderHero(){
 }
 function renderSources(){
   const S=SRC(), at=s=>s&&s.at?`${dd(s.at.slice(0,10))} at ${s.at.slice(11,16)}`:'';
-  $('src-sub').textContent=LIVE?`Rates collected ${dd(LIVE.collected_at.slice(0,10))} at ${LIVE.collected_at.slice(11,16)}.${META.schedule_time?` On your computer the daily run at ${META.schedule_time} collects them again and rebuilds this page.`:''}`:'No rates collected yet. Run update_dashboard.bat in the project folder.';
+  $('src-sub').textContent=LIVE?`Rates collected ${dd(LIVE.collected_at.slice(0,10))} at ${LIVE.collected_at.slice(11,16)}.${META.schedule_time?(ON_WEB?` They are collected again once a day, around ${META.schedule_time}, and this page is rebuilt.`:` On your computer the daily run at ${META.schedule_time} collects them again and rebuilds this page.`):''}`:'No rates collected yet. Run update_dashboard.bat in the project folder.';
   const n=NBP[NBP.length-1], R=[
     ['NBP','tables A and C, buy / mid / sell',`${f4(n.bid)} / ${f4(n.mid)} / ${f4(n.ask)}`,`${dd(n.date)}, ${n.noA.split('/')[0]}/A and ${n.noC.split('/')[0]}/C`,{ok:true}],
     ['ECB','reference rate',S.ecb&&S.ecb.mid?f4(S.ecb.mid):'—',S.ecb&&S.ecb.rate_date?dd(S.ecb.rate_date):'',S.ecb],
