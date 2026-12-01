@@ -1,11 +1,11 @@
 {
- "collected_at": "2026-11-30T10:21+02:00",
+ "collected_at": "2026-12-01T07:46+02:00",
  "sources": {
   "tavex": {
    "ok": true,
-   "at": "2026-11-30T10:21+02:00",
+   "at": "2026-12-01T07:46+02:00",
    "buy": 4.418,
-   "sell": 4.499,
+   "sell": 4.501,
    "mid": null,
    "rate_date": "",
    "details": {
@@ -25,51 +25,51 @@
     ],
     "sell_tiers": [
      [
-      4.499,
+      4.501,
       1.0,
-      889.47
+      889.08
      ],
      [
-      4.492,
-      890.47,
+      4.494,
+      890.08,
       0.0
      ]
     ],
     "tier_unit": "EUR",
     "big": {
      "buy": 4.424,
-     "sell": 4.492,
+     "sell": 4.494,
      "from_eur": 904.16
     }
    }
   },
   "internetowykantor": {
    "ok": true,
-   "at": "2026-11-30T10:21+02:00",
-   "buy": 4.4485,
-   "sell": 4.4785,
-   "mid": 4.4635,
-   "rate_date": "2026-11-30T08:21:41.103Z",
+   "at": "2026-12-01T07:46+02:00",
+   "buy": 4.4489,
+   "sell": 4.4789,
+   "mid": 4.4639,
+   "rate_date": "2026-12-01T05:46:21.071Z",
    "details": {
     "note": "online exchange, transfers only"
    }
   },
   "revolut": {
    "ok": true,
-   "at": "2026-11-30T10:21+02:00",
+   "at": "2026-12-01T07:46+02:00",
    "buy": null,
    "sell": null,
-   "mid": 4.443522026211653,
-   "rate_date": "2026-11-30T08:21+00:00",
+   "mid": 4.443225780239075,
+   "rate_date": "2026-12-01T05:46+00:00",
    "details": {
     "plan": "STANDARD_LT",
     "weekend_fee_pct_now": 0.0,
-    "rate_time_utc": "2026-11-30T08:21+00:00"
+    "rate_time_utc": "2026-12-01T05:46+00:00"
    }
   },
   "mastercard": {
    "ok": true,
-   "at": "2026-11-30T10:21+02:00",
+   "at": "2026-12-01T07:46+02:00",
    "buy": null,
    "sell": null,
    "mid": 4.463299,
@@ -80,19 +80,19 @@
   },
   "ecb": {
    "ok": true,
-   "at": "2026-11-30T10:21+02:00",
+   "at": "2026-12-01T07:46+02:00",
    "buy": null,
    "sell": null,
-   "mid": 4.4678,
-   "rate_date": "2026-11-27",
+   "mid": 4.474,
+   "rate_date": "2026-11-30",
    "details": {}
   },
   "nbp": {
    "ok": true,
-   "buy": 4.4338,
-   "sell": 4.5234,
-   "mid": 4.4673,
-   "rate_date": "2026-11-27",
+   "buy": 4.423,
+   "sell": 4.5124,
+   "mid": 4.4732,
+   "rate_date": "2026-11-30",
    "details": {}
   }
  }
