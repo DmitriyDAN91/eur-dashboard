@@ -4,16 +4,6 @@
  "code": "EUR",
  "rates": [
   {
-   "no": "222/A/NBP/2026",
-   "effectiveDate": "2026-11-16",
-   "mid": 4.4048
-  },
-  {
-   "no": "223/A/NBP/2026",
-   "effectiveDate": "2026-11-17",
-   "mid": 4.4032
-  },
-  {
    "no": "224/A/NBP/2026",
    "effectiveDate": "2026-11-18",
    "mid": 4.4089
@@ -102,6 +92,16 @@
    "no": "241/A/NBP/2026",
    "effectiveDate": "2026-12-11",
    "mid": 4.4788
+  },
+  {
+   "no": "242/A/NBP/2026",
+   "effectiveDate": "2026-12-14",
+   "mid": 4.4621
+  },
+  {
+   "no": "243/A/NBP/2026",
+   "effectiveDate": "2026-12-15",
+   "mid": 4.4595
   }
  ]
 }
