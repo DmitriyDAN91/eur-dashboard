@@ -101,3 +101,8 @@ collected_at,source,buy,sell,mid,rate_date,details
 2026-12-15T13:59+02:00,internetowykantor,4.4523,4.4823,4.4673,2026-12-15T11:59:11.105Z,"{""note"":""online exchange, transfers only""}"
 2026-12-15T13:59+02:00,revolut,,,4.447125628214544,2026-12-15T11:59+00:00,"{""plan"":""STANDARD_LT"",""weekend_fee_pct_now"":0.0,""rate_time_utc"":""2026-12-15T11:59+00:00""}"
 2026-12-15T13:59+02:00,ecb,,,4.4663,2026-12-14,{}
+2026-12-16T09:22+02:00,tavex,4.426,4.504,,,"{""office"":""30"",""office_found"":true,""buy_tiers"":[[4.426,0.0,901.32],[4.433,902.32,0.0]],""sell_tiers"":[[4.504,1.0,888.48],[4.497,889.48,0.0]],""tier_unit"":""EUR"",""big"":{""buy"":4.433,""sell"":4.497,""from_eur"":902.32}}"
+2026-12-16T09:22+02:00,internetowykantor,4.443,4.473,4.458,2026-12-16T07:22:31.105Z,"{""note"":""online exchange, transfers only""}"
+2026-12-16T09:22+02:00,revolut,,,4.437740720793866,2026-12-16T07:22+00:00,"{""plan"":""STANDARD_LT"",""weekend_fee_pct_now"":0.0,""rate_time_utc"":""2026-12-16T07:22+00:00""}"
+2026-12-16T09:22+02:00,mastercard,,,4.454,2026-12-15,"{""eur_per_pln"":0.2245173}"
+2026-12-16T09:22+02:00,ecb,,,4.4655,2026-12-15,{}
