@@ -1,98 +1,98 @@
 {
- "collected_at": "2026-12-17T21:42+02:00",
+ "collected_at": "2026-12-18T21:44+02:00",
  "sources": {
   "tavex": {
    "ok": true,
-   "at": "2026-12-17T21:42+02:00",
-   "buy": 4.396,
-   "sell": 4.485,
+   "at": "2026-12-18T21:44+02:00",
+   "buy": 4.387,
+   "sell": 4.477,
    "mid": null,
    "rate_date": "",
    "details": {
-    "office": "30",
-    "office_found": true,
+    "office": "general",
+    "office_found": false,
     "buy_tiers": [
      [
-      4.396,
+      4.387,
       0.0,
-      907.68
+      909.33
      ],
      [
-      4.402,
-      908.68,
+      4.394,
+      910.33,
       0.0
      ]
     ],
     "sell_tiers": [
      [
-      4.485,
+      4.477,
       1.0,
-      892.06
+      893.65
      ],
      [
-      4.479,
-      893.06,
+      4.471,
+      894.65,
       0.0
      ]
     ],
     "tier_unit": "EUR",
     "big": {
-     "buy": 4.402,
-     "sell": 4.479,
-     "from_eur": 908.68
+     "buy": 4.394,
+     "sell": 4.471,
+     "from_eur": 910.33
     }
    }
   },
   "internetowykantor": {
    "ok": true,
-   "at": "2026-12-17T21:42+02:00",
-   "buy": 4.4341,
-   "sell": 4.4641,
-   "mid": 4.4491,
-   "rate_date": "2026-12-17T19:42:41.107Z",
+   "at": "2026-12-18T21:44+02:00",
+   "buy": 4.4174,
+   "sell": 4.4474,
+   "mid": 4.4324,
+   "rate_date": "2026-12-18T19:44:21.092Z",
    "details": {
     "note": "online exchange, transfers only"
    }
   },
   "revolut": {
    "ok": true,
-   "at": "2026-12-17T21:42+02:00",
+   "at": "2026-12-18T21:44+02:00",
    "buy": null,
    "sell": null,
-   "mid": 4.428327917416429,
-   "rate_date": "2026-12-17T19:42+00:00",
+   "mid": 4.409240276887713,
+   "rate_date": "2026-12-18T19:44+00:00",
    "details": {
     "plan": "STANDARD_LT",
     "weekend_fee_pct_now": 0.0,
-    "rate_time_utc": "2026-12-17T19:42+00:00"
+    "rate_time_utc": "2026-12-18T19:44+00:00"
    }
   },
   "mastercard": {
    "ok": true,
-   "at": "2026-12-17T21:42+02:00",
+   "at": "2026-12-18T21:44+02:00",
    "buy": null,
    "sell": null,
-   "mid": 4.4526,
-   "rate_date": "2026-12-16",
+   "mid": 4.4445,
+   "rate_date": "2026-12-17",
    "details": {
-    "eur_per_pln": 0.2245879
+    "eur_per_pln": 0.2249972
    }
   },
   "ecb": {
    "ok": true,
-   "at": "2026-12-17T21:42+02:00",
+   "at": "2026-12-18T21:44+02:00",
    "buy": null,
    "sell": null,
-   "mid": 4.4565,
-   "rate_date": "2026-12-17",
+   "mid": 4.4383,
+   "rate_date": "2026-12-18",
    "details": {}
   },
   "nbp": {
    "ok": true,
-   "buy": 4.4255,
-   "sell": 4.5149,
-   "mid": 4.4504,
-   "rate_date": "2026-12-17",
+   "buy": 4.4153,
+   "sell": 4.5045,
+   "mid": 4.447,
+   "rate_date": "2026-12-18",
    "details": {}
   }
  }
