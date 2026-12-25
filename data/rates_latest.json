@@ -1,86 +1,86 @@
 {
- "collected_at": "2026-12-24T22:37+02:00",
+ "collected_at": "2026-12-25T22:31+02:00",
  "sources": {
   "tavex": {
    "ok": true,
-   "at": "2026-12-24T22:37+02:00",
-   "buy": 4.368,
-   "sell": 4.46,
+   "at": "2026-12-25T22:31+02:00",
+   "buy": 4.363,
+   "sell": 4.5,
    "mid": null,
    "rate_date": "",
    "details": {
-    "office": "30",
-    "office_found": true,
+    "office": "general",
+    "office_found": false,
     "buy_tiers": [
      [
-      4.368,
+      4.363,
       0.0,
-      913.29
+      914.54
      ],
      [
-      4.375,
-      914.29,
+      4.369,
+      915.54,
       0.0
      ]
     ],
     "sell_tiers": [
      [
-      4.46,
+      4.5,
       1.0,
-      897.27
+      889.27
      ],
      [
-      4.453,
-      898.27,
+      4.493,
+      890.27,
       0.0
      ]
     ],
     "tier_unit": "EUR",
     "big": {
-     "buy": 4.375,
-     "sell": 4.453,
-     "from_eur": 914.29
+     "buy": 4.369,
+     "sell": 4.493,
+     "from_eur": 915.54
     }
    }
   },
   "internetowykantor": {
    "ok": true,
-   "at": "2026-12-24T22:37+02:00",
-   "buy": 4.408,
-   "sell": 4.438,
-   "mid": 4.423,
-   "rate_date": "2026-12-24T20:37:41.109Z",
+   "at": "2026-12-25T22:31+02:00",
+   "buy": 4.409,
+   "sell": 4.439,
+   "mid": 4.424,
+   "rate_date": "2026-12-25T20:31:51.119Z",
    "details": {
     "note": "online exchange, transfers only"
    }
   },
   "revolut": {
    "ok": true,
-   "at": "2026-12-24T22:37+02:00",
+   "at": "2026-12-25T22:31+02:00",
    "buy": null,
    "sell": null,
-   "mid": 4.403104993030357,
-   "rate_date": "2026-12-24T20:37+00:00",
+   "mid": 4.402618261816664,
+   "rate_date": "2026-12-24T20:55+00:00",
    "details": {
     "plan": "STANDARD_LT",
     "weekend_fee_pct_now": 0.0,
-    "rate_time_utc": "2026-12-24T20:37+00:00"
+    "rate_time_utc": "2026-12-24T20:55+00:00"
    }
   },
   "mastercard": {
    "ok": true,
-   "at": "2026-12-24T22:37+02:00",
+   "at": "2026-12-25T22:31+02:00",
    "buy": null,
    "sell": null,
-   "mid": 4.4267,
-   "rate_date": "2026-12-23",
+   "mid": 4.4208,
+   "rate_date": "2026-12-25",
    "details": {
-    "eur_per_pln": 0.2259019
+    "eur_per_pln": 0.2262034
    }
   },
   "ecb": {
    "ok": true,
-   "at": "2026-12-24T22:37+02:00",
+   "at": "2026-12-25T22:31+02:00",
    "buy": null,
    "sell": null,
    "mid": 4.4243,
