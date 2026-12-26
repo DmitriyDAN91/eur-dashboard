@@ -1,75 +1,75 @@
 {
- "collected_at": "2026-12-25T22:31+02:00",
+ "collected_at": "2026-12-26T21:24+02:00",
  "sources": {
   "tavex": {
    "ok": true,
-   "at": "2026-12-25T22:31+02:00",
-   "buy": 4.363,
-   "sell": 4.5,
+   "at": "2026-12-26T21:24+02:00",
+   "buy": 4.37,
+   "sell": 4.484,
    "mid": null,
    "rate_date": "",
    "details": {
-    "office": "general",
-    "office_found": false,
+    "office": "30",
+    "office_found": true,
     "buy_tiers": [
      [
-      4.363,
+      4.37,
       0.0,
-      914.54
+      912.87
      ],
      [
-      4.369,
-      915.54,
+      4.377,
+      913.87,
       0.0
      ]
     ],
     "sell_tiers": [
      [
-      4.5,
+      4.484,
       1.0,
-      889.27
+      892.26
      ],
      [
-      4.493,
-      890.27,
+      4.478,
+      893.26,
       0.0
      ]
     ],
     "tier_unit": "EUR",
     "big": {
-     "buy": 4.369,
-     "sell": 4.493,
-     "from_eur": 915.54
+     "buy": 4.377,
+     "sell": 4.478,
+     "from_eur": 913.87
     }
    }
   },
   "internetowykantor": {
    "ok": true,
-   "at": "2026-12-25T22:31+02:00",
+   "at": "2026-12-26T21:24+02:00",
    "buy": 4.409,
    "sell": 4.439,
    "mid": 4.424,
-   "rate_date": "2026-12-25T20:31:51.119Z",
+   "rate_date": "2026-12-26T19:24:21.124Z",
    "details": {
     "note": "online exchange, transfers only"
    }
   },
   "revolut": {
    "ok": true,
-   "at": "2026-12-25T22:31+02:00",
+   "at": "2026-12-26T21:24+02:00",
    "buy": null,
    "sell": null,
-   "mid": 4.402618261816664,
+   "mid": 4.4081857182479744,
    "rate_date": "2026-12-24T20:55+00:00",
    "details": {
     "plan": "STANDARD_LT",
-    "weekend_fee_pct_now": 0.0,
+    "weekend_fee_pct_now": 1.0,
     "rate_time_utc": "2026-12-24T20:55+00:00"
    }
   },
   "mastercard": {
    "ok": true,
-   "at": "2026-12-25T22:31+02:00",
+   "at": "2026-12-26T21:24+02:00",
    "buy": null,
    "sell": null,
    "mid": 4.4208,
@@ -80,7 +80,7 @@
   },
   "ecb": {
    "ok": true,
-   "at": "2026-12-25T22:31+02:00",
+   "at": "2026-12-26T21:24+02:00",
    "buy": null,
    "sell": null,
    "mid": 4.4243,
